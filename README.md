@@ -18,5 +18,6 @@ Les mises à jour suivantes se font dans l’application : Paramètres > « Mett
 - Choix de la résolution : automatique, 1080p, 720p ou 480p
 - Amélioration d’image Anime4K
 - Historique des épisodes regardés et statistiques
+- Compte Discord facultatif, pour retrouver ses données sur tous ses appareils
 - Diffusion sur une télé Chromecast, Google TV, Samsung, LG ou autre avec DLNA
 - Présence Discord, sur Windows
