@@ -16,5 +16,5 @@ Les mises à jour suivantes se font dans l’application : Paramètres > « Mett
 - Choix de la saison, de l’épisode et de la langue pendant la vidéo
 - Choix automatique du lecteur le plus rapide
 - Amélioration d’image Anime4K
-- Diffusion sur une télé Chromecast ou Google TV
+- Diffusion sur une télé Chromecast, Google TV, Samsung, LG ou autre avec DLNA
 - Présence Discord, sur Windows
