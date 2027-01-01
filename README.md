@@ -1,0 +1,19 @@
+# Zanime-Sama
+
+Application pour regarder des anime, sur Windows et Android.
+
+## Télécharger
+
+- **Windows** : [dernière version](https://github.com/Jfdedit3/Zanime-samaFr/releases/latest), fichier `Zanime-Sama-Setup`. Il s’installe sans droits d’administrateur. Le setup n’est pas signé : Windows SmartScreen peut afficher un avertissement.
+- **Android** : fichier `Zanime-Sama-Android` de la [version Android la plus récente](https://github.com/Jfdedit3/Zanime-samaFr/releases). Il faut Android 9 ou plus récent et un processeur ARM 64 bits.
+
+Les mises à jour suivantes se font dans l’application : Paramètres > « Mettre à jour ».
+
+## Dans l’application
+
+- Catalogue, recherche, genres et calendrier des sorties
+- Ma liste, reprise de la lecture et épisodes vus
+- Choix de la saison, de l’épisode et de la langue pendant la vidéo
+- Amélioration d’image Anime4K
+- Diffusion sur une télé Chromecast ou Google TV
+- Présence Discord, sur Windows
