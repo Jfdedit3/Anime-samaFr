@@ -14,6 +14,7 @@ Les mises à jour suivantes se font dans l’application : Paramètres > « Mett
 - Catalogue, recherche, genres et calendrier des sorties
 - Ma liste, reprise de la lecture et épisodes vus
 - Choix de la saison, de l’épisode et de la langue pendant la vidéo
+- Choix automatique du lecteur le plus rapide
 - Amélioration d’image Anime4K
 - Diffusion sur une télé Chromecast ou Google TV
 - Présence Discord, sur Windows
